@@ -5,3 +5,8 @@ Given the mapping
 and an encoded message, count the number of ways it can be decoded.
 
 For example, the message '111' would give 3, since it could be decoded as 'aaa', 'ka', and 'ak'.
+
+As expected, this code returns the next results:
+ 2 for "11"
+ 3 for "111"
+ 2 for "13"
